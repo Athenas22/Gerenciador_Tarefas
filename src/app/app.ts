@@ -1,12 +1,24 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { HeaderComponent } from './components/header/header';
+import { FormModalComponent } from './components/form-modal/form-modal';
+import { KanbanBoardComponent } from './components/kanban-board/kanban-board';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [HeaderComponent, FormModalComponent, KanbanBoardComponent],
+  template: `
+    <main class="bg-slate-50 min-h-screen p-6">
+      <div class="max-w-6xl mx-auto">
+        
+        <app-header (clickAdd)="modalTarefa.abrir()"></app-header>
+        
+        <app-kanban-board></app-kanban-board>
+
+        <app-form-modal #modalTarefa></app-form-modal>
+
+      </div>
+    </main>
+  `
 })
-export class App {
-  protected readonly title = signal('my-app');
-}
+export class AppComponent {}

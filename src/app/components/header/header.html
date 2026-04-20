@@ -1,0 +1,19 @@
+<header class="mb-6">
+  <h1 class="text-3xl font-bold text-slate-800">Gerenciador de Tarefas - Estudos</h1>
+  <p class="text-slate-600 mt-1">Cards em 3 colunas: Para fazer, Em andamento, Concluídas.</p>
+  
+  <p class="text-indigo-600 font-semibold mt-2">
+    Total de tarefas cadastradas: {{ tarefasService.tarefas().length }}
+  </p>
+</header>
+
+<div class="mb-6 flex items-center justify-between">
+  <div>
+    <p class="text-slate-600">Adicione novas tarefas pelo botão <span class="font-semibold">+</span>.</p>
+  </div>
+  <div>
+    <button aria-label="Adicionar tarefa" class="w-10 h-10 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl hover:bg-indigo-700 shadow-sm cursor-pointer">
+      +
+    </button>
+  </div>
+</div>
