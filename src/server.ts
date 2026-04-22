@@ -38,7 +38,6 @@ app.use(
 /**
  * Handle all other requests by rendering the Angular application.
  */
-// CORREÇÃO: Adicionado ': any' para req, res e next
 app.use((req: any, res: any, next: any) => {
   angularApp
     .handle(req)
